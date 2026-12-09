@@ -69,7 +69,4 @@ Guglielmi, S.; **Sanarico, A.**; Maggini, N. “How Migrant Backgrounds Shape Ea
 Parenthood Timing: A Comparison Between Natives and Second-Generation Immigrants in a Student
 Cohort in Lombardy (Italy)”
 
-Carriero, R.; Guglielmi, S.; **Sanarico, A.** “Warm Ties, Late Departures: Intergenerational Relations
-and Home-Leaving Expectations among Italian Adolescents”
-
 ---
